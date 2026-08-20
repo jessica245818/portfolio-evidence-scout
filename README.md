@@ -22,6 +22,7 @@ The agent never edits the repository, publishes content, sends messages, or requ
 If Codex is installed elsewhere, change `CODEX_BIN` near the top of `run_agent.sh`.
 
 ```sh
+git clone https://github.com/jessica245818/portfolio-evidence-scout.git
 cd portfolio-evidence-scout
 chmod +x run_agent.sh
 ./run_agent.sh
